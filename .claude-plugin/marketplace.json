@@ -1,0 +1,15 @@
+{
+  "name": "physioflow",
+  "description": "Official Physioflow plugin by TCODE.",
+  "owner": {
+    "name": "TCODE",
+    "email": "contact@tcode.nc"
+  },
+  "plugins": [
+    {
+      "name": "physioflow",
+      "source": "./",
+      "description": "Practice settings, reference data and in-app guidance for Physioflow healthcare practices."
+    }
+  ]
+}

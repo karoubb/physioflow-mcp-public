@@ -1,0 +1,23 @@
+{
+  "name": "physioflow",
+  "version": "0.1.0",
+  "description": "Physioflow by TCODE helps healthcare professionals manage their practice software: find guidance, open screens, consult and update authorized practice settings, manage reference data and practitioner availability, and view aggregate practitioner revenue. Connect an existing Physioflow account; each action respects the user's permissions in the explicitly selected practice. The public connector cannot access patient records, individual clinical data or stored documents. It cannot perform diagnoses, purchases, new subscriptions or payments.",
+  "author": {
+    "name": "TCODE",
+    "email": "contact@tcode.nc",
+    "url": "https://tcode.nc"
+  },
+  "homepage": "https://tcode.nc/solutions/physioflow/plugins/claude/",
+  "repository": "https://github.com/karoubb/physioflow-mcp-public",
+  "license": "MIT",
+  "keywords": [
+    "physioflow",
+    "healthcare",
+    "practice-management",
+    "physiotherapy",
+    "new-caledonia",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://tcode.nc/solutions/physioflow/plugins/claude/confidentialite/",
+  "icon": ".claude-plugin/icon.png"
+}

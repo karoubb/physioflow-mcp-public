@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "physioflow": {
+      "type": "http",
+      "url": "https://app.physioflow.nc/api/idy1e/mcp/public"
+    }
+  }
+}
