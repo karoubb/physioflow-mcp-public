@@ -5,7 +5,7 @@ Connects Claude to [Physioflow](https://tcode.nc/solutions/physioflow/), practic
 ## What it does
 
 - In-app guidance and direct links to Physioflow screens
-- Practice, calendar, billing, communication and portal settings
+- Practice, calendar, billing, communication and portal configuration
 - Reference data: acts, prescribing doctors, transports, locations, practitioners
 - Practitioner availability (read and guarded create/update/delete)
 - Aggregate net revenue per practitioner

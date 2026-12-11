@@ -1,6 +1,6 @@
 ---
 name: physioflow
-description: Use the Physioflow connector to manage a healthcare practice (settings, reference data, practitioners, locations, availability, in-app guidance, aggregate practitioner revenue). Read before any Physioflow action.
+description: Use the Physioflow connector to manage a healthcare practice (configuration, reference data, practitioners, locations, availability, in-app guidance, aggregate practitioner revenue). Read before any Physioflow action.
 ---
 
 1. Call `idy1e_context_get` first. It lists the user's practices, roles, linked practitioner and local date. Pass the selected practice as `instance_id` to every tool; if several practices match, ask the user which one. Never assume the practice active in the app.

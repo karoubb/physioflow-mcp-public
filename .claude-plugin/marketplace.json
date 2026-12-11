@@ -8,7 +8,7 @@
     {
       "name": "physioflow",
       "source": "./",
-      "description": "Practice settings, reference data and in-app guidance for Physioflow healthcare practices."
+      "description": "Practice configuration, reference data and in-app guidance for Physioflow healthcare practices."
     }
   ]
 }
