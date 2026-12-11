@@ -12,7 +12,7 @@ Connects Claude to [Physioflow](https://tcode.nc/solutions/physioflow/), practic
 
 The public connector cannot access patient records, individual clinical data or stored documents, and performs no purchases, subscriptions or payments. Every action respects the user's role in the selected practice; changes with side effects require explicit confirmation.
 
-Requires an existing Physioflow account with access to a practice. Sign in to Physioflow when prompted.
+Requires an existing Physioflow account with access to a practice.
 
 ## Examples
 
