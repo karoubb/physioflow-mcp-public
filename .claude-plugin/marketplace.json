@@ -2,8 +2,7 @@
   "name": "physioflow",
   "description": "Official Physioflow plugin by TCODE.",
   "owner": {
-    "name": "TCODE",
-    "email": "contact@tcode.nc"
+    "name": "TCODE"
   },
   "plugins": [
     {
